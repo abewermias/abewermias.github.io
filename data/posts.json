@@ -1,5 +1,34 @@
 [
   {
+    "type": "daily",
+    "date": "2026-12-28",
+    "label": "",
+    "title": "Deploying a Wazuh SIEM and fixing a NAT problem",
+    "body": "Worked on: the first stage of my detection engineering lab. I deployed a Wazuh 4.14.12 server as a virtual machine in VMware Workstation Pro. I changed its network adapter from Bridged to NAT before the first start, because the appliance ships with publicly known default passwords.\n\nProblem: my laptop could not reach the server. Ping, SSH and HTTPS all failed, and at first the virtual machine looked frozen.\n\nInvestigation: the VMware log showed that the machine was running, and the server had a valid NAT address. On the laptop, VMware's NAT adapter (VMnet8) had a 169.254.x.x address, which Windows assigns itself when an adapter has no proper one. A route check confirmed that traffic was leaving over WiFi and never reached the virtual network.\n\nFix: I gave the adapter a static address in the same subnet as the server, using New-NetIPAddress in PowerShell. SSH then worked.\n\nSecurity: I replaced both default passwords. The passwd command failed for the server account with an authentication token error, so I set the password through sudo. For the dashboard admin account, I used Wazuh's own password tool, then confirmed that I could sign in with the new password.\n\nLearned: when a virtual machine does not answer, compare the host adapter's subnet with the machine's before suspecting the application.\n\nNext: build a Windows 11 virtual machine, install Sysmon and connect it to Wazuh.",
+    "tags": [
+      "detection engineering",
+      "Wazuh",
+      "SIEM",
+      "VMware",
+      "troubleshooting"
+    ],
+    "link": ""
+  },
+  {
+    "type": "projects",
+    "date": "2026-12-28",
+    "label": "In progress",
+    "title": "Detection engineering lab with Wazuh",
+    "body": "Goal: practise detection from start to finish. I will simulate an attack technique, find it in the logs, write a rule, tune it and investigate the alert.\n\nDesign: three virtual machines on a laptop with 16 GB of RAM, running VMware Workstation Pro. A Wazuh server collects logs and raises alerts. A Windows 11 machine with Sysmon will be the main target for attack simulations. An Ubuntu Server 24.04 machine will be the target for SSH brute force tests.\n\nKey choices: I used the ready-made Wazuh appliance instead of a manual install, so that my time goes into detections. The server sits behind NAT, and its default passwords have been replaced. I will add a host-only network before running any attack simulation.\n\nStatus: the Wazuh server is running and secured. No machine is sending it logs yet.\n\nNext: build the Windows machine, install Sysmon and connect it to Wazuh. Then I will write and test my first three detections: encoded PowerShell, a new scheduled task and SSH brute force.",
+    "tags": [
+      "detection engineering",
+      "Wazuh",
+      "Sysmon",
+      "home lab"
+    ],
+    "link": ""
+  },
+  {
     "type": "articles",
     "date": "2027-09-10",
     "title": "Hybrid Semantic-Graph Neural Network Approaches for Adversarially Robust Detection of Living-off-the-Land (LotL) Attacks in Enterprise Telemetry: A Systematic Literature Review ,MSc Cybersecurity, AASTU · Ermias Abew Tesema · December 2026",
