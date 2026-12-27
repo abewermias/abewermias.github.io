@@ -36,17 +36,17 @@
       "CyberOps Associate",
       "CCNA and CCNP",
       "CSOC",
-      "CompTIA Security+"
+      "CompTIA Security+",
+      "Network Security From Addis Ababa University"
     ],
     "now": [
       "MSc in Cybersecurity, Addis Ababa Science and Technology University",
-      "Security engineering"
-    ],
-    "next": []
+      "Information Security engineering",
+      "Certified Ethical Hacker (CEH) "
+    ]
   },
   "thesis": {
-    "title": "",
-    "question": "",
+    "title": "Hybrid Semantic-Graph Neural Network Approaches for Adversarially Robust Detection of Living-off-the-Land (LotL) Attacks in Enterprise Telemetry",
     "status": "In progress"
   },
   "experience": [
@@ -74,20 +74,6 @@
       "when": "Aug 2021 to Nov 2021",
       "what": "System Software Developer, INSA",
       "detail": "I developed and tested system software and firmware components."
-    }
-  ],
-  "tools": [
-    {
-      "group": "Monitoring and SIEM",
-      "items": "QRadar, Splunk"
-    },
-    {
-      "group": "Network detection",
-      "items": "Darktrace"
-    },
-    {
-      "group": "Networking",
-      "items": "Routers, switches, firewalls, VLANs, DHCP, DNS"
     }
   ],
   "education": [
@@ -161,8 +147,7 @@
       "level": "Intermediate"
     },
     {
-      "name": "Cyber-attack countermeasures",
-      "level": ""
+      "name": "Cyber-attack countermeasures"
     }
   ],
   "languages": [
@@ -173,6 +158,20 @@
     {
       "name": "English",
       "level": "C1"
+    }
+  ],
+  "tools": [
+    {
+      "group": "Monitoring and SIEM",
+      "items": "QRadar, Splunk"
+    },
+    {
+      "group": "Network detection",
+      "items": "Darktrace"
+    },
+    {
+      "group": "Networking",
+      "items": "Routers, switches, firewalls, VLANs, DHCP, DNS"
     }
   ]
 }
