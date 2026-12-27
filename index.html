@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cybersecurity blog</title>
+<meta name="claude:search" content="A personal cybersecurity blog and portfolio. Visitors filter posts by category (daily log, projects, articles, learning notes, certificates), search them, and see a learning path, experience, tools and contact links, under an illustration of a watch desk at dawn. Also called a security journal, personal website or online CV.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#21131f);--ink:light-dark(#2b1428,#fbeee9);--soft:light-dark(#6b4f66,#cdb3c4);--line:light-dark(#dcccd6,#533850);--field:light-dark(#ffd9c7,#3a2036);--hot:light-dark(#b3261e,#ff9a7d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px}p{margin:0;max-width:66ch}
+a{color:inherit;text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px}
+.blank{color:var(--hot);border-bottom:2px dashed}.soft{color:var(--soft)}
+.row{border-top:1px solid var(--line);padding:20px 0;display:grid;gap:6px}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{position:relative;background:#ffb08f;color:#2b1428;overflow:hidden}
+.hero nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:10px max(5vw,16px)}
+.hero nav a{padding:10px 0;font-weight:600;text-decoration:none}.hero nav a:hover{text-decoration:underline}
+.hero .say{padding:clamp(20px,4vw,48px) max(5vw,16px) 0}
+.hero h1{font-size:clamp(36px,6vw,52px)}.hero .say p{margin-top:14px;font-size:18px;max-width:52ch}
+.hero .role{font-weight:600}.hero .blank{color:#7d120c}
+.hero svg{display:block;width:100%;height:clamp(230px,38vw,430px);margin-top:12px}
+</style>
+<header class="hero">
+<nav aria-label="Sections"><a href="#blog">Blog</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#path">Learning path</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="say in"><h1 id="name"><span class="blank">Add your name</span></h1><p class="role" id="headline">SOC investigator, studying security engineering</p><p id="intro"></p></div>
+<svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A watch desk with three monitors, facing hills at sunrise">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffb08f"/><stop offset="1" stop-color="#ffe0a8"/></linearGradient><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b2b55"/><stop offset="1" stop-color="#3a1a38"/></linearGradient></defs>
+<rect width="1200" height="430" fill="url(#sky)"/>
+<circle cx="800" cy="185" r="92" fill="#fff3cf"/>
+<path d="M0 215Q130 130 270 190T560 165T850 205T1200 140V430H0Z" fill="#ef8a78"/>
+<path d="M0 270Q180 190 360 250T720 235T1200 215V430H0Z" fill="#c65a66"/>
+<path d="M0 320Q240 250 480 305T900 285T1200 300V430H0Z" fill="#8c3a58"/>
+<rect y="378" width="1200" height="52" fill="#2b1428"/><rect y="378" width="1200" height="5" fill="#ffcf9e"/>
+<g stroke="#2b1428" stroke-width="9">
+<rect x="345" y="205" width="210" height="136" rx="8" fill="url(#scr)"/><rect x="570" y="180" width="270" height="164" rx="8" fill="url(#scr)"/><rect x="855" y="205" width="210" height="136" rx="8" fill="url(#scr)"/></g>
+<path d="M437 345h26v26h36v8h-98v-8h36zM690 348h30v23h44v8H646v-8h44zM947 345h26v26h36v8h-98v-8h36z" fill="#2b1428"/>
+<g fill="#e9a3a0"><rect x="365" y="226" width="120" height="8" rx="4"/><rect x="365" y="246" width="165" height="8" rx="4"/><rect x="365" y="266" width="95" height="8" rx="4"/><rect x="365" y="306" width="145" height="8" rx="4"/></g>
+<rect x="365" y="286" width="170" height="8" rx="4" fill="#fff3cf"/>
+<path d="M592 305h38l14-20 18 28 16-42 17 34h28l14-78 20 78h62" fill="none" stroke="#fff3cf" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="737" cy="227" r="9" fill="#ff5a43"/>
+<g fill="none" stroke="#e9a3a0" stroke-width="4"><path d="M905 275L960 240L1015 262M960 240L965 308L1015 262"/></g><g fill="#fff3cf"><circle cx="905" cy="275" r="11"/><circle cx="1015" cy="262" r="11"/><circle cx="965" cy="308" r="11"/></g><circle cx="960" cy="240" r="14" fill="#ff5a43"/>
+<path d="M250 338h52v40h-52z" fill="#fff3cf"/><path d="M250 338h16v40h-16z" fill="#e9b79a"/><path d="M302 346q22 0 22 13t-22 13" fill="none" stroke="#fff3cf" stroke-width="7"/><path d="M266 328q-8-12 0-22t0-20M285 328q-8-12 0-22t0-20" fill="none" stroke="#fff3cf" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+</svg>
+</header>
+
+<main>
+<style>
+#cats{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 16px}
+#cats a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:2px solid var(--line);border-radius:6px;font-weight:600;text-decoration:none}
+#cats a:hover{border-color:var(--ink)}#cats a[aria-current]{background:#5b2b55;border-color:#5b2b55;color:#fff3ec}#cats span{font-weight:400}
+#q{width:100%;max-width:420px;min-height:44px;padding:0 14px;font:16px Figtree,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:6px}#q:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+#about{margin:20px 0}details{border-top:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer;padding:14px 0;display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 24px;list-style:none}summary::-webkit-details-marker{display:none}
+summary b{font:700 22px/1.25 "Familjen Grotesk",system-ui,sans-serif}summary:hover b{text-decoration:underline;text-underline-offset:4px}
+.full{padding:0 0 16px calc(11em + 24px)}.full p{margin-bottom:16px}.tag{font:600 14px Figtree,system-ui,sans-serif;color:var(--hot);margin-left:8px}
+#more{min-height:44px;padding:0 18px;margin-top:20px;font:600 16px Figtree,system-ui,sans-serif;color:#fff3ec;background:#5b2b55;border:0;border-radius:6px;cursor:pointer}
+@media(max-width:700px){summary{grid-template-columns:minmax(0,1fr)}.full{padding-left:0}}
+</style>
+<section class="band" id="blog"><div class="in"><h2>Blog</h2>
+<nav id="cats" aria-label="Post categories"></nav>
+<input id="q" type="search" placeholder="Search posts" aria-label="Search posts">
+<p id="about" class="soft" aria-live="polite"></p><div id="posts"></div><button id="more" hidden>Show older posts</button></div></section>
+
+<style>#steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:28px 0 40px}#steps>div{border-top:6px solid #8c3a58;padding-top:14px}#steps>div:nth-child(2){border-color:var(--hot)}#steps>div:nth-child(3){border-top-style:dashed}#steps ul{margin:10px 0 0;padding:0;list-style:none}#steps li{padding:4px 0}@media(max-width:600px){#steps{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band" id="path" style="background:var(--field)"><div class="in"><h2>Learning path</h2><div id="steps"></div><h3>Thesis research</h3><div id="tbody" style="margin-top:10px"></div></div></section>
+
+<style>#xp .row{grid-template-columns:minmax(0,9em) minmax(0,1fr)}#xp .row div{display:grid;gap:4px}
+@media(max-width:480px){#xp .row{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band" id="experience"><div class="in two"><h2>Experience</h2><div id="xp"></div></div></section>
+
+<style>#edu .row{grid-template-columns:150px minmax(0,1fr);gap:4px 24px}#sk,#lang{list-style:none;padding:0;margin:0}#sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 32px}#sk li,#lang li{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding:10px 0}
+@media(max-width:480px){#edu .row{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band" id="education"><div class="in two"><h2>Education</h2><div id="edu"></div></div></section>
+<section class="band" id="skills"><div class="in two"><h2>Skills and languages</h2><div><ul id="sk"></ul><h3 style="margin:28px 0 12px">Languages</h3><ul id="lang"></ul></div></div></section>
+
+<style>#tools{background:#5b2b55;color:#fff3ec}#tools .blank{color:#ffc2ad}#tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;margin-top:28px}#tl p{margin-top:8px}#built{margin-top:40px;padding-top:24px;border-top:1px solid #93678c}</style>
+<section class="band" id="tools"><div class="in"><h2>What I use</h2><div id="tl"></div><p id="built"><b>How this site is made:</b> plain HTML, CSS and JavaScript, with the posts kept in separate data files. It has no tracking, cookies or forms. The design and first draft were made with Claude.</p></div></section>
+
+</main>
+
+<style>#contact{background:#b3261e;color:#fff}#contact .blank{color:#ffe3d6}#cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:20px;margin:28px 0 0}#cl dt{font-weight:600}#cl dd{margin:4px 0 0;overflow-wrap:anywhere}#cl a{display:inline-block;padding:8px 0}</style>
+<footer class="band" id="contact"><div class="in"><h2>Contact</h2><p id="loc" style="margin-top:12px"></p><dl id="cl"></dl></div></footer>
+
+<script>
+(async()=>{
+const load=async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw new Error(f+' '+r.status);return r.json()};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const val=(s,hint)=>s?esc(s):`<span class="blank">${esc(hint)}</span>`;
+const [S,posts]=await Promise.all([load('data/site.json'),load('data/posts.json')]);
+// The editor may leave out empty fields, so fill in safe defaults.
+S.path={done:[],now:[],next:[],...S.path};
+for(const k in S.path)S.path[k]=S.path[k]||[];
+S.thesis=S.thesis||{};
+for(const k of ['links','experience','tools','education','skills','languages'])S[k]=S[k]||[];
+S.posts=(posts||[]).map(p=>({...p,title:p.title||'',tags:p.tags||[],body:(p.body||'').split(/\r?\n\s*\n/).map(b=>b.trim()).filter(Boolean)}));
+$('name').innerHTML=val(S.name,'Add your name');
+if(S.name)document.title=S.name+' cybersecurity blog';
+$('headline').textContent=S.headline;$('intro').textContent=S.intro;
+$('steps').innerHTML=[['done','Learned','Add topics you have finished'],['now','Learning now','Add your current topic'],['next','Next','Add what you plan to study']].map(([k,t,h])=>`<div><h3>${t}</h3><ul>${(S.path[k].length?S.path[k]:['']).map(x=>`<li>${val(x,h)}</li>`).join('')}</ul></div>`).join('');
+$('tbody').innerHTML=`<p>${val(S.thesis.title,'Add your thesis title')}</p><p>${val(S.thesis.question,'Add the question it answers, in one sentence')}</p><p class="soft">${esc(S.thesis.status)}</p>`;
+$('xp').innerHTML=S.experience.map(e=>`<div class="row"><span>${val(e.when,'Add dates')}</span><div><h3>${esc(e.what)}</h3><p>${esc(e.detail)}</p></div></div>`).join('');
+$('edu').innerHTML=S.education.map(e=>`<div class="row"><span>${esc(e.when)}</span><div><h3>${esc(e.what)}</h3><p>${esc(e.where)}</p></div></div>`).join('');
+const pairs=L=>L.map(x=>`<li><span>${esc(x.name)}</span><span class="soft">${esc(x.level)}</span></li>`).join('');
+$('sk').innerHTML=pairs(S.skills);$('lang').innerHTML=pairs(S.languages);
+$('education').hidden=!S.education.length;$('skills').hidden=!(S.skills.length||S.languages.length);
+$('tl').innerHTML=S.tools.map(t=>`<div><h3>${esc(t.group)}</h3><p>${val(t.items,'Add tools')}</p></div>`).join('');
+const C={all:['All posts','Everything, newest first.'],daily:['Daily log','Short notes on what I practised and learned each day.'],projects:['Projects','Labs, tools and scripts I have built.'],articles:['Articles','Longer write-ups on security topics.'],learning:['Learning notes','What I took from courses, books and labs.'],certificates:['Certificates','Certificates I have earned, with links to verify them.']};
+const P=[...S.posts].sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+const day=d=>{const m=/^(\d{4})-(\d\d?)-(\d\d?)$/.exec(d||'');return m?new Date(+m[1],m[2]-1,+m[3]).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}):esc(d||'')};
+let cat='all',shown=10;
+const draw=()=>{
+  const q=$('q').value.trim().toLowerCase();
+  $('cats').innerHTML=Object.keys(C).map(k=>`<a href="#${k}"${k===cat?' aria-current="true"':''}>${C[k][0]} <span>${k==='all'?P.length:P.filter(p=>p.type===k).length}</span></a>`).join('');
+  const L=P.filter(p=>(cat==='all'||p.type===cat)&&(!q||[p.title,...p.body,...(p.tags||[])].join(' ').toLowerCase().includes(q)));
+  $('about').textContent=L.length?C[cat][1]:q?'No posts match that search.':'No posts here yet.';
+  $('posts').innerHTML=L.slice(0,shown).map(p=>`<details><summary><span class="soft">${esc((C[p.type]||[p.type])[0])}${p.date?'<br>'+day(p.date):''}</span><span><b>${esc(p.title)}</b>${p.label?`<span class="tag">${esc(p.label)}</span>`:''}</span></summary><div class="full">${p.body.map(b=>`<p>${esc(b)}</p>`).join('')}${p.link?`<p><a href="${esc(p.link)}">Open the link</a></p>`:''}${(p.tags||[]).length?`<p class="soft">Topics: ${esc(p.tags.join(', '))}</p>`:''}</div></details>`).join('');
+  $('more').hidden=L.length<=shown;
+};
+const go=()=>{const h=location.hash.slice(1);if(C[h]){cat=h;shown=10;draw();$('blog').scrollIntoView()}};
+$('q').addEventListener('input',()=>{shown=10;draw()});
+$('more').addEventListener('click',()=>{shown+=10;draw()});
+addEventListener('hashchange',go);
+const hot=self.claude?.hot;hot?.snapshot?.(()=>({q:$('q').value}));
+const start=d=>{if(d?.q)$('q').value=d.q;draw();go()};
+hot?.ready?hot.ready(start):start(hot?.data);
+$('loc').innerHTML=val(S.location,'Add your location or "Remote"');
+$('cl').innerHTML=S.links.map(l=>`<div><dt>${esc(l.label)}</dt><dd>${l.url?`<a href="${esc(l.url)}">${esc(l.text||l.url)}</a>`:`<span class="blank">Add link</span>`}</dd></div>`).join('');
+})().catch(e=>{console.error(e);document.getElementById('about').textContent='The posts could not be loaded. If you opened this file directly, preview it through a local web server instead.'});
+</script>
+</body>
+</html>

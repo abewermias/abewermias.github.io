@@ -1,0 +1,119 @@
+# Settings for the Pages CMS editor (https://app.pagescms.org).
+media:
+  input: files
+  output: files
+
+content:
+  - name: posts
+    label: Posts
+    type: file
+    path: data/posts.json
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{title} ({type}, {date})"
+    fields:
+      - name: type
+        label: Category
+        type: select
+        required: true
+        options:
+          values:
+            - { value: daily, label: Daily log }
+            - { value: projects, label: Projects }
+            - { value: articles, label: Articles }
+            - { value: learning, label: Learning notes }
+            - { value: certificates, label: Certificates }
+      - name: date
+        label: Date
+        type: date
+      - name: label
+        label: Label
+        type: string
+        description: Leave empty for a finished post. Any word here shows beside the title. It does not hide the post.
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: body
+        label: Text
+        type: text
+        required: true
+        description: Leave an empty line between paragraphs. This is public, so no employer or client names, real incidents, internal tools, shift times or passwords.
+      - name: tags
+        label: Topics
+        type: string
+        list: true
+      - name: link
+        label: Link
+        type: string
+        description: A full web address starting with https://, or empty.
+
+  - name: site
+    label: Profile
+    type: file
+    path: data/site.json
+    fields:
+      - { name: name, label: Full name, type: string }
+      - { name: headline, label: Headline, type: string }
+      - { name: intro, label: Introduction, type: text }
+      - { name: location, label: Location, type: string, description: City and country, or Remote. }
+      - name: links
+        label: Contact links
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: text, label: Text shown, type: string }
+          - { name: url, label: Address, type: string, description: "Examples: https://..., mailto:me@example.com, files/cv.pdf" }
+      - name: path
+        label: Learning path
+        type: object
+        fields:
+          - { name: done, label: Learned, type: string, list: true }
+          - { name: now, label: Learning now, type: string, list: true }
+          - { name: next, label: Next, type: string, list: true }
+      - name: thesis
+        label: Thesis
+        type: object
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: question, label: Question, type: text }
+          - { name: status, label: Status, type: string }
+      - name: experience
+        label: Experience
+        type: object
+        list: true
+        fields:
+          - { name: when, label: Dates, type: string }
+          - { name: what, label: Role, type: string }
+          - { name: detail, label: Details, type: text }
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields:
+          - { name: when, label: Dates, type: string }
+          - { name: what, label: Degree, type: string }
+          - { name: where, label: School, type: string }
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: level, label: Level, type: string }
+      - name: languages
+        label: Languages
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: level, label: Level, type: string }
+      - name: tools
+        label: Tools
+        type: object
+        list: true
+        fields:
+          - { name: group, label: Group, type: string }
+          - { name: items, label: Tools, type: string }

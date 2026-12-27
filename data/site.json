@@ -1,0 +1,178 @@
+{
+  "name": "Ermias Abew Tesema",
+  "headline": "Security Operations Center Analyst II",
+  "intro": "I have expertise in cybersecurity, incident response, threat intelligence and SIEM tools. I focus on using advanced security strategies and automation to improve threat detection and strengthen an organisation's defences. This is where I record my cybersecurity work: what I practise each day, what I build, what I write and what I'm learning.",
+  "location": "Addis Ababa, Ethiopia",
+  "links": [
+    {
+      "label": "Email",
+      "text": "abewermias@gmail.com",
+      "url": "mailto:abewermias@gmail.com"
+    },
+    {
+      "label": "Phone",
+      "text": "+251 915 290 821",
+      "url": "tel:+251915290821"
+    },
+    {
+      "label": "LinkedIn",
+      "text": "linkedin.com/in/ermias-abew1988",
+      "url": "https://www.linkedin.com/in/ermias-abew1988"
+    },
+    {
+      "label": "GitHub",
+      "text": "github.com/abewermias",
+      "url": "https://github.com/abewermias"
+    },
+    {
+      "label": "CV",
+      "text": "Download my CV (PDF)",
+      "url": "files/cv.pdf"
+    }
+  ],
+  "path": {
+    "done": [
+      "Certified in Cybersecurity (CC)",
+      "CyberOps Associate",
+      "CCNA and CCNP",
+      "CSOC",
+      "CompTIA Security+"
+    ],
+    "now": [
+      "MSc in Cybersecurity, Addis Ababa Science and Technology University",
+      "Security engineering"
+    ],
+    "next": []
+  },
+  "thesis": {
+    "title": "",
+    "question": "",
+    "status": "In progress"
+  },
+  "experience": [
+    {
+      "when": "Sep 2025 to now",
+      "what": "Security Operations Center Analyst II, Awash Bank",
+      "detail": "I triage 60 to 100+ security alerts a day across SIEM platforms, separating genuine threats from noise. I tuned QRadar and Splunk correlation rules, which reduced false positives by over 30%. I analyse network traffic and logs to detect anomalies and emerging attack patterns, coordinate vulnerability remediation with IT teams, and document incident response procedures to standardise threat handling across the SOC."
+    },
+    {
+      "when": "Mar 2024 to Sep 2025",
+      "what": "IT Officer, Awash Bank",
+      "detail": "I managed endpoint security and network infrastructure across bank operations, ran backup and disaster recovery plans to protect business continuity, and coordinated patch management to reduce exposure to known vulnerabilities."
+    },
+    {
+      "when": "Mar 2023 to Mar 2024",
+      "what": "Network Administrator, Awash Bank",
+      "detail": "I configured routers, switches and firewalls and maintained consistent network uptime. I enforced network security policies and access controls, and managed VLANs, subnets and IP addressing (DHCP and DNS)."
+    },
+    {
+      "when": "Nov 2021 to Mar 2023",
+      "what": "Digital Channel Officer, Awash Bank",
+      "detail": "I led digital channel initiatives to increase customer engagement."
+    },
+    {
+      "when": "Aug 2021 to Nov 2021",
+      "what": "System Software Developer, INSA",
+      "detail": "I developed and tested system software and firmware components."
+    }
+  ],
+  "tools": [
+    {
+      "group": "Monitoring and SIEM",
+      "items": "QRadar, Splunk"
+    },
+    {
+      "group": "Network detection",
+      "items": "Darktrace"
+    },
+    {
+      "group": "Networking",
+      "items": "Routers, switches, firewalls, VLANs, DHCP, DNS"
+    }
+  ],
+  "education": [
+    {
+      "when": "Oct 2025 to now",
+      "what": "MSc in Cybersecurity",
+      "where": "Addis Ababa Science and Technology University"
+    },
+    {
+      "when": "Oct 2021 to Oct 2023",
+      "what": "Master of Arts in Project Management",
+      "where": "Maryland International College"
+    },
+    {
+      "when": "Sep 2016 to Dec 2020",
+      "what": "BSc in Electrical Engineering",
+      "where": "Adama Science and Technology University"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Security Operations Center",
+      "level": "Expert"
+    },
+    {
+      "name": "Incident response",
+      "level": "Expert"
+    },
+    {
+      "name": "Threat intelligence",
+      "level": "Expert"
+    },
+    {
+      "name": "Log analysis",
+      "level": "Expert"
+    },
+    {
+      "name": "Network troubleshooting",
+      "level": "Expert"
+    },
+    {
+      "name": "IT security operations",
+      "level": "Advanced"
+    },
+    {
+      "name": "Cybersecurity",
+      "level": "Advanced"
+    },
+    {
+      "name": "Network security",
+      "level": "Advanced"
+    },
+    {
+      "name": "QRadar and Splunk",
+      "level": "Advanced"
+    },
+    {
+      "name": "Darktrace",
+      "level": "Advanced"
+    },
+    {
+      "name": "Security automation and scripting",
+      "level": "Advanced"
+    },
+    {
+      "name": "AI engineering",
+      "level": "Advanced"
+    },
+    {
+      "name": "Explainable AI (XAI)",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Cyber-attack countermeasures",
+      "level": ""
+    }
+  ],
+  "languages": [
+    {
+      "name": "Amharic",
+      "level": "Mother tongue"
+    },
+    {
+      "name": "English",
+      "level": "C1"
+    }
+  ]
+}
